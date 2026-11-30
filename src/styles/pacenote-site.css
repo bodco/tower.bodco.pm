@@ -316,3 +316,9 @@ html[data-brand='pacenote'][data-style='broadsheet'] .pn-hot .pn-plan__btn { bac
 .pn-rp__p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--pn-ink-2); }
 @media (max-width: 1000px) { .pn-rp { grid-template-columns: minmax(0, 1fr); gap: 32px; } .pn-rp__side { position: static; } }
 @media (max-width: 640px) { .pn-rp { padding-top: 32px; padding-bottom: 48px; } .pn-rp__frame iframe { height: 620px; } }
+/* PB-151 (28.11): the download page offers two builds (standard and Volya), each with its own version */
+.pn-dl__pick { margin: 8px 0 0; color: var(--pn-ink-3); }
+.pn-dl__builds { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.pn-dl__build { border: var(--pn-bw, 1px) solid var(--pn-rule); border-radius: var(--pn-r); padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; background: var(--pn-surface); }
+.pn-dl__bname { margin: 0; font-size: 18px; font-weight: 600; color: var(--pn-ink); }
+.pn-dl__bnote { margin: 0; font-size: 14px; line-height: 1.45; color: var(--pn-ink-2); }

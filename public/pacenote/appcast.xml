@@ -6,6 +6,16 @@
     <description>Pacenote updates</description>
     <language>en</language>
     <item>
+      <title>Pacenote 0.28.0</title>
+      <pubDate>Mon, 30 Nov 2026 07:15:18 GMT</pubDate>
+      <sparkle:version>276</sparkle:version>
+      <sparkle:shortVersionString>0.28.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.28.0</sparkle:releaseNotesLink>
+      <description><![CDATA[]]></description>
+      <enclosure url="https://github.com/bodco/pacenote/releases/download/v0.28.0/Pacenote-0.28.0-beta.dmg" length="23489118" type="application/octet-stream" sparkle:edSignature="SjpuiHcLhRcb0ZIvWRmHIr0KnHRafm5J3mjwl0lJPq8N/AZo3RAMgfeaH7apWN5lzU0MHgmINJjDiYT8jrpcBA=="/>
+    </item>
+    <item>
       <title>Pacenote 0.27.2</title>
       <pubDate>Mon, 23 Nov 2026 10:08:06 GMT</pubDate>
       <sparkle:version>275</sparkle:version>
@@ -94,16 +104,6 @@
       <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.25.0</sparkle:releaseNotesLink>
       <description><![CDATA[]]></description>
       <enclosure url="https://github.com/bodco/live-tips/releases/download/v0.25.0/Pacenote-0.25.0-beta.dmg" length="19121670" type="application/octet-stream" sparkle:edSignature="a5XWUjEpvhyhJrOYtpiih7R+QO5maHMFEX6i8gbrJ2Z0RVta1KoUIr5kXsSU2DNUP4znsOm5SmDwolzb8JunDA=="/>
-    </item>
-    <item>
-      <title>Pacenote 0.24.0</title>
-      <pubDate>Wed, 18 Nov 2026 11:35:24 GMT</pubDate>
-      <sparkle:version>265</sparkle:version>
-      <sparkle:shortVersionString>0.24.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.24.0</sparkle:releaseNotesLink>
-      <description><![CDATA[]]></description>
-      <enclosure url="https://github.com/bodco/live-tips/releases/download/v0.24.0/Pacenote-0.24.0-beta.dmg" length="17503492" type="application/octet-stream" sparkle:edSignature="7XlJwa0qP7x+OkeXkjjAVWIAgVXNxOJGmjW36TedvbGrPE8NwpCs5riLRwCfx/dr4bRVWmCN4QsI22+3PMEdBg=="/>
     </item>
   </channel>
 </rss>

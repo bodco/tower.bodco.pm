@@ -8,6 +8,7 @@ import Base from '../layouts/Base.astro';
 import PnMark from '../components/PnMark.astro';
 import PN_VERSION from '../data/pacenote-version.json';
 import PN_DOMAIN from '../data/pacenote-domain.json';
+import PN_BUILDS from '../data/pacenote-builds.json';
 import { pnHref, type Lang } from '../i18n/ui';
 
 interface Props { lang: Lang }
@@ -34,6 +35,7 @@ const T = uk
       req: [['Мак', 'Apple Silicon (M1 і новіші)'], ['macOS', '14.4 Sonoma і новіші'], ['Диск', 'близько 3 ГБ'], ['ШІ', 'Claude, ChatGPT, Gemini чи локальний'], ['Дзвінки', 'Meet, Zoom, Teams, будь-який застосунок']],
       sum: 'Звірте файл із', sumLink: 'контрольними сумами SHA-256', skill: 'Або візьміть Pacenote як скіл для Cowork →', report: 'Знайшли баг чи маєте ідею? Напишіть нам →',
       mb: 'МБ', locale: 'uk-UA',
+      pick: 'Оберіть збірку', std: 'Pacenote', stdNote: 'Стандартна збірка. Підключається до сервера Pacenote.', vol: 'Pacenote for Volya', volNote: 'Збірка компанії Volya. Підключається до сервера Volya, для команди Volya.',
     }
   : {
       title: 'Download Pacenote for Mac',
@@ -50,7 +52,11 @@ const T = uk
       req: [['Mac', 'Apple Silicon (M1 or later)'], ['macOS', '14.4 Sonoma or later'], ['Disk', 'about 3 GB'], ['AI', 'Claude, ChatGPT, Gemini or local'], ['Calls', 'Meet, Zoom, Teams, any app']],
       sum: 'Check the file with the', sumLink: 'SHA-256 checksums', skill: 'Or use Pacenote as a Cowork skill →', report: 'Found a bug or have an idea? Tell us →',
       mb: 'MB', locale: 'en-US',
+      pick: 'Choose a build', std: 'Pacenote', stdNote: 'The standard build. Connects to the Pacenote server.', vol: 'Pacenote for Volya', volNote: 'The Volya company build. Connects to the Volya server, for the Volya team.',
     };
+const VOL = PN_BUILDS.volya;
+const volMB = (VOL.bytes / 1e6).toLocaleString(T.locale, { maximumFractionDigits: 1 });
+const STD_VER = PN_BUILDS.standard.version || PN_VERSION.version;
 const MAILTO = `mailto:?subject=${encodeURIComponent(T.subj)}&body=${encodeURIComponent(PAGE)}`;
 ---
 <Base title={T.title} description={T.desc} brand="pacenote">
@@ -59,13 +65,28 @@ const MAILTO = `mailto:?subject=${encodeURIComponent(T.subj)}&body=${encodeURICo
     <div class="pn-dl__main">
       <p class="pn-lbl pn-dl__lbl"><a href={pnHref(lang)}>Pacenote</a> / {T.lbl}</p>
       <h1 class="pn-dl__h" id="pn-dl-h">{T.h}</h1>
-      <div class="pn-dl__get" aria-live="polite">
-        <span class="pn-dl__busy"><PnMark kind="spin" size={24} />{T.busy}</span>
-        <span class="pn-dl__ready">
-          <a class="pn-btn pn-btn--lg" id="pn-dl-btn" href={DMG} download>{T.btn} {PN_VERSION.version}</a>
-          <span class="pn-dl__meta" id="pn-dl-meta">Pacenote.dmg · {T.ver} {PN_VERSION.version} · {T.beta}</span>
-        </span>
-      </div>
+      <p class="pn-lbl pn-dl__pick" id="pn-dl-pick">{T.pick}</p>
+      <ul class="pn-dl__builds" aria-labelledby="pn-dl-pick">
+        <li class="pn-dl__build">
+          <p class="pn-dl__bname">{T.std}</p>
+          <p class="pn-dl__bnote">{T.stdNote}</p>
+          <div class="pn-dl__get" aria-live="polite">
+            <span class="pn-dl__busy"><PnMark kind="spin" size={24} />{T.busy}</span>
+            <span class="pn-dl__ready">
+              <a class="pn-btn pn-btn--lg" id="pn-dl-btn" href={DMG} download>{T.btn} {STD_VER}</a>
+              <span class="pn-dl__meta" id="pn-dl-meta">Pacenote.dmg · {T.ver} {STD_VER} · {T.beta}</span>
+            </span>
+          </div>
+        </li>
+        <li class="pn-dl__build">
+          <p class="pn-dl__bname">{T.vol}</p>
+          <p class="pn-dl__bnote">{T.volNote}</p>
+          <div class="pn-dl__get">
+            <a class="pn-btn pn-btn--lg pn-btn--ghost" id="pn-dl-volya" href={VOL.url} download>{T.btn} {VOL.version}</a>
+            <span class="pn-dl__meta">{VOL.url.split('/').pop()} · {T.ver} {VOL.version} · {volMB} {T.mb}</span>
+          </div>
+        </li>
+      </ul>
       <p class="pn-dl__phone">{T.phone}</p>
       <a class="pn-btn pn-btn--lg pn-btn--ghost pn-dl__mail" href={MAILTO}>{T.mail}</a>
       <ol class="pn-dl__steps">
