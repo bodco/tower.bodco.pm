@@ -292,7 +292,7 @@ The first one opens a window. Press **Install** and wait until it finishes.
 The recorder lives in the [Pacenote repository](https://github.com/bodco/live-tips) (the app installs its own copy, this is for the skill). Download the repository, then ask Claude in a task with the `work` folder:
 
 ```
-copy the recorder folder from ~/work/live-tips to ~/work/Tools/live-transcriber
+copy the recorder folder from ~/code/Bodco/Pacenote/app to ~/code/Tools/live-transcriber
 ```
 
 </details>
@@ -303,7 +303,7 @@ copy the recorder folder from ~/work/live-tips to ~/work/Tools/live-transcriber
 This one you run yourself in Terminal, because macOS gives sound permissions only to the person at the Mac:
 
 ```
-bash ~/work/Tools/live-transcriber/install.sh
+bash ~/code/Tools/live-transcriber/install.sh
 ```
 
 It builds a small audio program, installs the speech model (about 1.6 GB) and then tests your sound.
@@ -333,14 +333,14 @@ Missed the pop-ups? Open **System Settings**, **Privacy & Security**:
 Who is speaking (a local voice model, about 30 MB):
 
 ```
-bash ~/work/Tools/live-transcriber/bin/install-voices.sh
+bash ~/code/Tools/live-transcriber/bin/install-voices.sh
 ```
 
 Local search by meaning: install [Ollama](https://ollama.com), then index each project once before its calls (later runs only add changed files):
 
 ```
 ollama pull bge-m3
-~/work/Tools/live-transcriber/bin/lt index "$HOME/work/Orbit"
+~/code/Tools/live-transcriber/bin/lt index "$HOME/work/Orbit"
 ```
 
 </details>
@@ -351,7 +351,7 @@ ollama pull bge-m3
 Ask Claude:
 
 ```
-check ~/work/Tools/live-transcriber/logs/install.log and tell me if the install is OK
+check ~/code/Tools/live-transcriber/logs/install.log and tell me if the install is OK
 ```
 
 **Done when** the log ends with `install OK` and both the `mic` and `sys` peaks are above zero. If `sys` is zero, most likely nothing was playing during the test. Play a video and ask Claude to run the system audio check from `docs/en/17-live-tips.md`.
@@ -362,7 +362,7 @@ check ~/work/Tools/live-transcriber/logs/install.log and tell me if the install 
 <summary>7. Try the tips window</summary>
 
 ```
-python3 ~/work/Tools/live-transcriber/bin/demo_prompter.py
+python3 ~/code/Tools/live-transcriber/bin/demo_prompter.py
 ```
 
 A scripted call of about 2 minutes plays in the real window: a speech, tips, a question marker, a "Who is speaking?" card, a microphone warning. Press 🆘 and ⏸ to see what they do. To check stealth, start a meeting in Google Meet, share your entire screen and look at what Meet shows you are presenting. **Done when** the window is not in that picture.

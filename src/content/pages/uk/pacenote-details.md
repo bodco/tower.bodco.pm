@@ -292,7 +292,7 @@ brew install python@3.12
 Записувач лежить у [репозиторії Pacenote](https://github.com/bodco/live-tips) (застосунок ставить власну копію, це для скіла). Завантажте репозиторій і попросіть Claude у задачі з папкою `work`:
 
 ```
-copy the recorder folder from ~/work/live-tips to ~/work/Tools/live-transcriber
+copy the recorder folder from ~/code/Bodco/Pacenote/app to ~/code/Tools/live-transcriber
 ```
 
 </details>
@@ -303,7 +303,7 @@ copy the recorder folder from ~/work/live-tips to ~/work/Tools/live-transcriber
 Цей крок ви робите самі в Terminal, бо дозволи на звук macOS дає лише людині за Маком:
 
 ```
-bash ~/work/Tools/live-transcriber/install.sh
+bash ~/code/Tools/live-transcriber/install.sh
 ```
 
 Він збирає невелику аудіопрограму, ставить модель мовлення (приблизно 1.6 ГБ) і тестує звук.
@@ -333,14 +333,14 @@ bash ~/work/Tools/live-transcriber/install.sh
 Хто говорить (локальна голосова модель, приблизно 30 МБ):
 
 ```
-bash ~/work/Tools/live-transcriber/bin/install-voices.sh
+bash ~/code/Tools/live-transcriber/bin/install-voices.sh
 ```
 
 Локальний пошук за змістом: встановіть [Ollama](https://ollama.com), потім один раз проіндексуйте кожен проєкт перед його дзвінками (далі додаються лише змінені файли):
 
 ```
 ollama pull bge-m3
-~/work/Tools/live-transcriber/bin/lt index "$HOME/work/Orbit"
+~/code/Tools/live-transcriber/bin/lt index "$HOME/work/Orbit"
 ```
 
 </details>
@@ -351,7 +351,7 @@ ollama pull bge-m3
 Попросіть Claude:
 
 ```
-check ~/work/Tools/live-transcriber/logs/install.log and tell me if the install is OK
+check ~/code/Tools/live-transcriber/logs/install.log and tell me if the install is OK
 ```
 
 **Готово, коли** лог закінчується на `install OK`, а піки `mic` і `sys` більші за нуль. Якщо `sys` нуль, найчастіше під час тесту нічого не грало. Увімкніть відео і попросіть Claude запустити перевірку системного звуку з `docs/uk/17-live-tips.md`.
@@ -362,7 +362,7 @@ check ~/work/Tools/live-transcriber/logs/install.log and tell me if the install 
 <summary>7. Спробуйте вікно-суфлер</summary>
 
 ```
-python3 ~/work/Tools/live-transcriber/bin/demo_prompter.py
+python3 ~/code/Tools/live-transcriber/bin/demo_prompter.py
 ```
 
 У справжньому вікні програється сценарій дзвінка приблизно на 2 хвилини: промова, підказки, рядок питання, картка "Хто говорить?", попередження про мікрофон. Натисніть 🆘 і ⏸, щоб побачити, що вони роблять. Щоб перевірити приховування, почніть мітинг у Google Meet, покажіть весь екран і подивіться, що Meet показує як вашу демонстрацію. **Готово, коли** вікна на тому зображенні немає.
