@@ -29,6 +29,8 @@ for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png']) cpSyn
 // 0.16.0 (Pacenote updates, Sparkle 2): the app reads https://pacenote.bodco.pm/appcast.xml. Its source is
 // public/pacenote/appcast.xml, written by live-tips tools/make_appcast.py at a release (pacenote-ship).
 if (existsSync(join(SRC, 'pacenote', 'appcast.xml'))) cpSync(join(SRC, 'pacenote', 'appcast.xml'), join(OUT, 'appcast.xml'));
+// 0.28.0 (30.11, owner): the owner's own build (io.github.bodco.pacenote) reads https://pacenote.bodco.pm/own/appcast.xml.
+if (existsSync(join(SRC, 'pacenote', 'own', 'appcast.xml'))) { mkdirSync(join(OUT, 'own'), { recursive: true }); cpSync(join(SRC, 'pacenote', 'own', 'appcast.xml'), join(OUT, 'own', 'appcast.xml')); }
 writeFileSync(join(OUT, 'site.webmanifest'), JSON.stringify({
   name: 'Pacenote', short_name: 'Pacenote', start_url: '/', display: 'browser',
   background_color: '#0E1014', theme_color: '#0E1014',

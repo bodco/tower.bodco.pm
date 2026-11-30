@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Pacenote</title>
+    <link>https://pacenote.bodco.pm/appcast.xml</link>
+    <description>Pacenote updates</description>
+    <language>en</language>
+    <item>
+      <title>Pacenote 0.28.0</title>
+      <pubDate>Mon, 30 Nov 2026 08:01:20 GMT</pubDate>
+      <sparkle:version>9276</sparkle:version>
+      <sparkle:shortVersionString>0.28.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.28.0</sparkle:releaseNotesLink>
+      <description><![CDATA[]]></description>
+      <enclosure url="https://github.com/bodco/pacenote/releases/download/v0.28.0/Pacenote-own-0.28.0.dmg" length="24185526" type="application/octet-stream" sparkle:edSignature="uodjV/PZN0wOvCdoRXX4Kw80vk5VQ3DnssZWk6lOGfoxZ8cxBZ6t2/ukI6xj8oCmUtonNZLUyyAxNSnnq9OXCQ=="/>
+    </item>
+  </channel>
+</rss>
