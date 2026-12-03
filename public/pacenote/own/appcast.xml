@@ -6,6 +6,16 @@
     <description>Pacenote updates</description>
     <language>en</language>
     <item>
+      <title>Pacenote 0.28.2</title>
+      <pubDate>Thu, 03 Dec 2026 08:11:50 GMT</pubDate>
+      <sparkle:version>9279</sparkle:version>
+      <sparkle:shortVersionString>0.28.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.28.2</sparkle:releaseNotesLink>
+      <description><![CDATA[]]></description>
+      <enclosure url="https://github.com/bodco/pacenote/releases/download/v0.28.2/Pacenote-own-0.28.2.dmg" length="24775241" type="application/octet-stream" sparkle:edSignature="MnAhTckpVB4dXnjjJj0iJMlPqlmFyUmeCnw/obL6v1FaXXs5D43tx0bfPF3vCfdKYR6H1s6JvdKC9IqOgvCUBg=="/>
+    </item>
+    <item>
       <title>Pacenote 0.28.0</title>
       <pubDate>Mon, 30 Nov 2026 08:01:20 GMT</pubDate>
       <sparkle:version>9276</sparkle:version>
