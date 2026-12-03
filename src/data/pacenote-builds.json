@@ -1,5 +1,11 @@
 {
   "_note": "PB-151 (28.11): the two Pacenote builds offered on the download page. The release flow updates the line it releases (standard: version only, the file comes from the GitHub release and the appcast; volya: version, url, bytes). Never hand-edit pages for this.",
-  "standard": { "version": "0.28.0" },
-  "volya": { "version": "0.27.2", "url": "https://pacenote-volya-api.bodco.pm/updates/Pacenote-0.27.2-volya-5001.dmg", "bytes": 20679240 }
+  "standard": {
+    "version": "0.28.2"
+  },
+  "volya": {
+    "version": "0.28.2",
+    "url": "https://pacenote-volya-api.bodco.pm/updates/Pacenote-0.28.2-volya-5003.dmg",
+    "bytes": 24775888
+  }
 }
