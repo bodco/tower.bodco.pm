@@ -6,6 +6,16 @@
     <description>Pacenote updates</description>
     <language>en</language>
     <item>
+      <title>Pacenote 0.29.0</title>
+      <pubDate>Mon, 07 Dec 2026 08:53:02 GMT</pubDate>
+      <sparkle:version>9280</sparkle:version>
+      <sparkle:shortVersionString>0.29.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.29.0</sparkle:releaseNotesLink>
+      <description><![CDATA[<ul><li>A second Prepare of an unchanged call no longer builds the sheet again (PB-174). A tester&#x27;s call was prepared</li><li>The tips engine prepares the call context while the speech model loads (PB-174). The tips engine reads the</li><li>A question asked in the first seconds of a call gets its tip (PB-174). The two project searches of the call</li><li>Numbers for both entries above (PB-174), synthetic bench only, not a real call: cd spikes/m0 &amp;&amp; python -m pytest</li><li>After-call notes are ready sooner (PB-174, part 1). A 27-minute call took 2 min 17 s from its end to its notes.</li><li>The lead&#x27;s view of call analysis in the guide and the privacy policy (PB-15). The privacy policy (English and</li><li>Settings &gt; Team for call analysis (PB-15). A team lead, admin, owner or C-level gets a Team page in Settings</li><li>Average score by person in the Team overview (PB-15). For a team lead or C-level, while the organization&#x27;s lead</li><li>Call analysis in the Team tab: the call rows and the colleague&#x27;s call page (PB-15). For a team lead or C-level,</li><li>The Analysis tab says who else sees it, and the evidence notice (PB-15). The line under a call&#x27;s analysis now</li><li>Call analysis uses your organization&#x27;s standard, also offline (PB-15). The app now reads the call analysis</li><li>The Sales scorecard sends no quotes (PB-15). The scorecard a sales call sends for the Team tab now carries each</li></ul>]]></description>
+      <enclosure url="https://github.com/bodco/pacenote/releases/download/v0.29.0/Pacenote-own-0.29.0.dmg" length="25714626" type="application/octet-stream" sparkle:edSignature="zzFkB9y37IfKFYpmFIFhw7Ls3k7mADzZf7UiwzkNGKZ2J2zDvUAtwBt/V9dXclEQ8bFEHMfLb+/NYmwXpyOVAw=="/>
+    </item>
+    <item>
       <title>Pacenote 0.28.2</title>
       <pubDate>Thu, 03 Dec 2026 08:11:50 GMT</pubDate>
       <sparkle:version>9279</sparkle:version>
