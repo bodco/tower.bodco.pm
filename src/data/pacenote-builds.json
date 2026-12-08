@@ -1,7 +1,7 @@
 {
   "_note": "PB-151 (28.11): the two Pacenote builds offered on the download page. The release flow updates the line it releases (standard: version only, the file comes from the GitHub release and the appcast; volya: version, url, bytes). Never hand-edit pages for this.",
   "standard": {
-    "version": "0.30.0"
+    "version": "0.30.1"
   },
   "volya": {
     "version": "0.30.0",
