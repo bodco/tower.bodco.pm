@@ -6,6 +6,16 @@
     <description>Pacenote updates</description>
     <language>en</language>
     <item>
+      <title>Pacenote 0.30.2</title>
+      <pubDate>Tue, 08 Dec 2026 15:12:23 GMT</pubDate>
+      <sparkle:version>9284</sparkle:version>
+      <sparkle:shortVersionString>0.30.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.30.2</sparkle:releaseNotesLink>
+      <description><![CDATA[<ul><li>Volya: one shadow under buttons, no ring around them. In the light Volya theme buttons, chips and tabs drew three</li></ul>]]></description>
+      <enclosure url="https://github.com/bodco/pacenote/releases/download/v0.30.2/Pacenote-own-0.30.2.dmg" length="25863714" type="application/octet-stream" sparkle:edSignature="kjRw70tyP90YP8t0PhEXxqzPDXURFw/nKQAQU9+9rYXdsUpmM9GJ6d1Y05wOksztBjJvmLhyALIRISegw2PvBA=="/>
+    </item>
+    <item>
       <title>Pacenote 0.30.1</title>
       <pubDate>Tue, 08 Dec 2026 12:00:34 GMT</pubDate>
       <sparkle:version>9282</sparkle:version>
