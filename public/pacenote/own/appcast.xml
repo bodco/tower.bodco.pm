@@ -6,6 +6,16 @@
     <description>Pacenote updates</description>
     <language>en</language>
     <item>
+      <title>Pacenote 0.30.1</title>
+      <pubDate>Tue, 08 Dec 2026 12:00:34 GMT</pubDate>
+      <sparkle:version>9282</sparkle:version>
+      <sparkle:shortVersionString>0.30.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.30.1</sparkle:releaseNotesLink>
+      <description><![CDATA[<ul><li>The side tabs scroll sideways (PB-185). In a narrow tips window Transcript, Questions, On me and Brief no longer</li><li>Questions: its own field and numbered chips (PB-185). The Questions tab has a field for a question, so it is</li><li>Volya: buttons, fields and chips outside Home are rounded (PB-184). Get ready, the call pages, call setup,</li></ul>]]></description>
+      <enclosure url="https://github.com/bodco/pacenote/releases/download/v0.30.1/Pacenote-own-0.30.1.dmg" length="25864345" type="application/octet-stream" sparkle:edSignature="cFe30D+OaygFv+6L1myRKJJoa9dN13cYhCsszkO6Ihk2Bm5+Fpj1u4yPED8kVL9qlga9YIbaJ37dWww1mJM6DA=="/>
+    </item>
+    <item>
       <title>Pacenote 0.30.0</title>
       <pubDate>Mon, 07 Dec 2026 20:22:08 GMT</pubDate>
       <sparkle:version>9281</sparkle:version>
