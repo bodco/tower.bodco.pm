@@ -6,6 +6,16 @@
     <description>Pacenote updates</description>
     <language>en</language>
     <item>
+      <title>Pacenote 0.31.1</title>
+      <pubDate>Wed, 09 Dec 2026 06:59:21 GMT</pubDate>
+      <sparkle:version>286</sparkle:version>
+      <sparkle:shortVersionString>0.31.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.31.1</sparkle:releaseNotesLink>
+      <description><![CDATA[<ul><li>Tips window: the buttons of the confirm strip work. End call, End and start, Remove and Cancel shared a message</li><li>Tips window: its settings are remembered between calls. The speakers panel open or collapsed, the first-call</li><li>A call no longer starts blind when the tips engine is broken. When only the tips engine modules are missing (a</li></ul>]]></description>
+      <enclosure url="https://github.com/bodco/pacenote/releases/download/v0.31.1/Pacenote-0.31.1-beta.dmg" length="26398108" type="application/octet-stream" sparkle:edSignature="u8CnssNuFTv728jSxHgKiHVnO8gWJTk/xy4rXQsLzzIMXTFsVIu8koC2hVWYIHMHgi++5+D4vRIZTk9M/q2bAA=="/>
+    </item>
+    <item>
       <title>Pacenote 0.31.0</title>
       <pubDate>Wed, 09 Dec 2026 05:48:10 GMT</pubDate>
       <sparkle:version>285</sparkle:version>
@@ -94,16 +104,6 @@
       <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.27.1</sparkle:releaseNotesLink>
       <description><![CDATA[]]></description>
       <enclosure url="https://github.com/bodco/live-tips/releases/download/v0.27.1/Pacenote-0.27.1-beta.dmg" length="20673652" type="application/octet-stream" sparkle:edSignature="3d153ADNWwcITwphsDbCmUlibSZCpCZgX52SrkPr5MKeYl5MFUJXXSFmHH09LWUYa5/psVFxPXFh3myC9FLQDw=="/>
-    </item>
-    <item>
-      <title>Pacenote 0.27.0</title>
-      <pubDate>Mon, 23 Nov 2026 07:29:41 GMT</pubDate>
-      <sparkle:version>273</sparkle:version>
-      <sparkle:shortVersionString>0.27.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.27.0</sparkle:releaseNotesLink>
-      <description><![CDATA[]]></description>
-      <enclosure url="https://github.com/bodco/live-tips/releases/download/v0.27.0/Pacenote-0.27.0-beta.dmg" length="20672774" type="application/octet-stream" sparkle:edSignature="8Yji/aD9Q438oW/j3R7CqmORURsPFc/k17Pig3LR6NIIrbeZAAIJyKxkSL7MhYDA1+RTHX2UzZbn0SUbPsEJCw=="/>
     </item>
   </channel>
 </rss>
