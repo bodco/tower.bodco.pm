@@ -6,6 +6,16 @@
     <description>Pacenote updates</description>
     <language>en</language>
     <item>
+      <title>Pacenote 0.31.0</title>
+      <pubDate>Wed, 09 Dec 2026 05:47:00 GMT</pubDate>
+      <sparkle:version>9285</sparkle:version>
+      <sparkle:shortVersionString>0.31.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.31.0</sparkle:releaseNotesLink>
+      <description><![CDATA[<ul><li>Delete a call everywhere (PB-6). &quot;Delete call…&quot; in a call page&#x27;s menu and in the call menus of Home, Past calls</li><li>Delete from server says when a sync is running (PB-6). &quot;Delete from server…&quot; on a call that was syncing at that</li><li>Undo of the tasks added after a call now shows in the call&#x27;s HubSpot sync log (PB-6). When the toast&#x27;s Undo</li><li>Removing a project whose folder is already gone no longer crashes (PB-196). If you deleted a project&#x27;s folder in</li><li>A past scheduled call without a recording no longer waits on Home forever. It leaves the list 2 hours after its end; a call with a recording stays until it is processed (PB-197).</li><li>A finished install stays installed after a restart (PB-187). Components no longer start installing again when the work folder was chosen after the install: the move to the new app folder runs even when the work folder has no Tools folder yet, and a launch moves parts left in the old folder. An install cut short says so in the Setup window and continues with what is missing, and logs/setup.log gets one line per component with why it counts as missing.</li><li>Search calls finds a finished call and its summary (PB-195). A word search in a project folder found nothing from</li></ul>]]></description>
+      <enclosure url="https://github.com/bodco/pacenote/releases/download/v0.31.0/Pacenote-own-0.31.0.dmg" length="26392642" type="application/octet-stream" sparkle:edSignature="kgB9WsDS0nEDAKkatHOX+FjCq2mtfQHqpZ4JwAkN2bm/QS77zDdErAEtaQNciFYC/BP/vihBGmjdl81Iwwm6DQ=="/>
+    </item>
+    <item>
       <title>Pacenote 0.30.2</title>
       <pubDate>Tue, 08 Dec 2026 15:12:23 GMT</pubDate>
       <sparkle:version>9284</sparkle:version>
