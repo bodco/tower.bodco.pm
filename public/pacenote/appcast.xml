@@ -6,6 +6,16 @@
     <description>Pacenote updates</description>
     <language>en</language>
     <item>
+      <title>Pacenote 0.31.0</title>
+      <pubDate>Wed, 09 Dec 2026 05:48:10 GMT</pubDate>
+      <sparkle:version>285</sparkle:version>
+      <sparkle:shortVersionString>0.31.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.31.0</sparkle:releaseNotesLink>
+      <description><![CDATA[<ul><li>Delete a call everywhere (PB-6). &quot;Delete call…&quot; in a call page&#x27;s menu and in the call menus of Home, Past calls</li><li>Delete from server says when a sync is running (PB-6). &quot;Delete from server…&quot; on a call that was syncing at that</li><li>Undo of the tasks added after a call now shows in the call&#x27;s HubSpot sync log (PB-6). When the toast&#x27;s Undo</li><li>Removing a project whose folder is already gone no longer crashes (PB-196). If you deleted a project&#x27;s folder in</li><li>A past scheduled call without a recording no longer waits on Home forever. It leaves the list 2 hours after its end; a call with a recording stays until it is processed (PB-197).</li><li>A finished install stays installed after a restart (PB-187). Components no longer start installing again when the work folder was chosen after the install: the move to the new app folder runs even when the work folder has no Tools folder yet, and a launch moves parts left in the old folder. An install cut short says so in the Setup window and continues with what is missing, and logs/setup.log gets one line per component with why it counts as missing.</li><li>Search calls finds a finished call and its summary (PB-195). A word search in a project folder found nothing from</li></ul>]]></description>
+      <enclosure url="https://github.com/bodco/pacenote/releases/download/v0.31.0/Pacenote-0.31.0-beta.dmg" length="26394146" type="application/octet-stream" sparkle:edSignature="GWLnbBJNZUbq2iXgus3JyIAv09Oi7YJGsBRvu9HIXTpKoNVQ7uPGA3PVJVD02q4mkG3WdcbT73+W1cQbwoIhAA=="/>
+    </item>
+    <item>
       <title>Pacenote 0.30.2</title>
       <pubDate>Tue, 08 Dec 2026 15:11:15 GMT</pubDate>
       <sparkle:version>284</sparkle:version>
@@ -94,16 +104,6 @@
       <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.27.0</sparkle:releaseNotesLink>
       <description><![CDATA[]]></description>
       <enclosure url="https://github.com/bodco/live-tips/releases/download/v0.27.0/Pacenote-0.27.0-beta.dmg" length="20672774" type="application/octet-stream" sparkle:edSignature="8Yji/aD9Q438oW/j3R7CqmORURsPFc/k17Pig3LR6NIIrbeZAAIJyKxkSL7MhYDA1+RTHX2UzZbn0SUbPsEJCw=="/>
-    </item>
-    <item>
-      <title>Pacenote 0.26.4</title>
-      <pubDate>Fri, 20 Nov 2026 16:45:35 GMT</pubDate>
-      <sparkle:version>272</sparkle:version>
-      <sparkle:shortVersionString>0.26.4</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.26.4</sparkle:releaseNotesLink>
-      <description><![CDATA[]]></description>
-      <enclosure url="https://github.com/bodco/live-tips/releases/download/v0.26.4/Pacenote-0.26.4-beta.dmg" length="19758562" type="application/octet-stream" sparkle:edSignature="0dnxpK2dCircJNiVvbuyv4XiW+TB/jTHQ9DlsBwLXLIF03NYlSlnnRhwbpxSWHSlLGH1fT93CUNiN6wt5glwDA=="/>
     </item>
   </channel>
 </rss>
