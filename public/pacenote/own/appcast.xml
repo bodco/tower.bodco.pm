@@ -6,6 +6,16 @@
     <description>Pacenote updates</description>
     <language>en</language>
     <item>
+      <title>Pacenote 0.32.0</title>
+      <pubDate>Thu, 10 Dec 2026 12:11:56 GMT</pubDate>
+      <sparkle:version>9287</sparkle:version>
+      <sparkle:shortVersionString>0.32.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.32.0</sparkle:releaseNotesLink>
+      <description><![CDATA[<ul><li>A Notion page that is not a database can be a destination. The database pickers in Settings &gt; Integrations &gt;</li><li>New Notion pages show up without reconnecting. The list of what Pacenote sees was loaded once and kept, so a</li><li>Pacenote offers to move itself to Applications. Started from the disk image, from Downloads or from a</li><li>The Screen Recording permission no longer loses your place. The onboarding says before the button that macOS</li><li>A helper that hangs at start is reported, not taken as working. The check before a call took an audio helper that</li><li>The Volya build opens in the Volya style. After the update, a Volya app on Roadbook or Broadsheet moves to Volya once; a style picked after that is kept (Settings &gt; General &gt; Appearance).</li><li>A restored recorder helper no longer waits for macOS approval. When Pacenote puts a changed core file back from</li><li>The projects folder is made by itself. The onboarding folder step only used ~/work when it already existed,</li><li>Prepare brief with no project offers to make one. Instead of a quiet &quot;Choose a project first&quot;, the Get ready</li><li>Setup says what it installs in plain words. The What to install step names the parts as speech recognition, the</li><li>Permissions show a live status and open the exact Settings pane. Microphone, system audio, screen recording and</li><li>Google Calendar in onboarding for people who sign in with Google (read only). The &quot;Connect your tools&quot; step</li></ul>]]></description>
+      <enclosure url="https://github.com/bodco/pacenote/releases/download/v0.32.0/Pacenote-own-0.32.0.dmg" length="27296070" type="application/octet-stream" sparkle:edSignature="sM0xEa54T67/mSEDu3bFus1Tj+5z2Oot5ksu5wz9a7S1nBXDeiRId8BZ3FIeLmtb1XQvIWMyteH5KVTZ4y3LCQ=="/>
+    </item>
+    <item>
       <title>Pacenote 0.31.1</title>
       <pubDate>Wed, 09 Dec 2026 06:58:25 GMT</pubDate>
       <sparkle:version>9286</sparkle:version>
