@@ -6,6 +6,16 @@
     <description>Pacenote updates</description>
     <language>en</language>
     <item>
+      <title>Pacenote 0.34.2</title>
+      <pubDate>Wed, 23 Dec 2026 06:30:58 GMT</pubDate>
+      <sparkle:version>288</sparkle:version>
+      <sparkle:shortVersionString>0.34.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.34.2</sparkle:releaseNotesLink>
+      <description><![CDATA[<ul><li>The preset can be changed in Quick. Get ready &gt; Quick &gt; Setup &gt; Change has a Preset list next to Project, with the shared presets and your own; before, it only named the preset and a change needed Expert. Quick stays Quick, and the series remembers your choice.</li><li>Tips repeat the previous answer less. A tip on a question already answered is recognised when the AI names the topic in other words or marks the repeat as urgent; a question with a new name or number still gets its own tip (PB-316).</li><li>Hanging up stops the call sooner. After the meeting app lets go of the microphone, the call now stops once the system sound has been quiet for 20 seconds instead of 60 (about 45 seconds after you hang up in all, measured on Windows). A webinar or a recording that keeps playing still never stops the call. Mac and Windows.</li><li>app.log says why a meeting did not open on Start call. Pacenote now writes what it found on this Mac (Chrome profiles, the Google Meet app, the ways it offered) and why it opened nothing (no calendar event, no meeting link, the setting is off), so a missing &quot;Where to open the meeting&quot; panel can be traced from one call.</li><li>A call stays with the account that made it. On a computer where more than one Pacenote account signs in, a call is synced only by the account that was signed in when it ended; before, a change of account sent the last 30 days of calls again as the new account&#x27;s own. A call from before is checked with the server, and one whose owner cannot be told waits for Sync now on its page. Home on the Mac lists the signed-in account&#x27;s calls; the files stay where they are.</li><li>Call files upload again for projects kept on the server. The upload program missed a library (cryptography) and ended at start; it is installed with the next component update, Settings &gt; Components checks for it, and the call page says when uploads cannot start.</li><li>Fix: a name added to the other side stays. A person you add to (or take off) the other side in Expert preparation is kept with the call, in the sheet, the preparation and Start call, and an added name comes back from the prepared sheet after Pacenote restarts; calendar invitees still fill the list, and one person written two ways stays one chip.</li><li>Mac: Choose file works in the Console tab. Console &gt; Organization &gt; Playbook (and any page with a file field, in the Console tab or the in-app browser) now opens the macOS file panel.</li><li>Preparation follows the call language. The brief and the cards and facts the live tips are made from are now in the language the call starts with, also when that language was picked in the tips window after an Up Next call or a series call was saved; before, such a brief could come out Ukrainian for an English call. The interface language never decides it, and an Output language you choose still wins (PB-315).</li><li>Call notes: &quot;next Wednesday&quot; is one date everywhere. Said on a Monday, it is the Wednesday two days later in Action items as in Promises; an action item no longer got the Wednesday a week later, on Windows and on the Mac.</li><li>Call notes: a weekday said with its day of the month is that one date. &quot;Thursday the 7th&quot; said on December 21 is written as Thursday 2027-01-07, not as the next Thursday with &quot;the 7th&quot; left behind it (&quot;2026-12-24 the 7th (2027-01-07)&quot;), in Decisions, Action items and Promises, on Windows and on the Mac.</li><li>Call notes: the heading is the call&#x27;s title as you typed it. The notes started with the file name&#x27;s lowercase words (&quot;Call notes: weekly sync with northwind&quot;); now they take the title from the transcript (&quot;Call notes: Weekly sync with Northwind&quot;), on Windows and on the Mac.</li></ul>]]></description>
+      <enclosure url="https://github.com/bodco/pacenote/releases/download/v0.34.2/Pacenote-0.34.2-beta.dmg" length="30613023" type="application/octet-stream" sparkle:edSignature="RzkZ05QrBu0jNGi3sxDy0JhiBf5bDUT+89m2tekYn/Sjn+lQrPkD0xBi7VCSZsYfIY7ilQVnoUELbkjwWwJiCg=="/>
+    </item>
+    <item>
       <title>Pacenote 0.32.0</title>
       <pubDate>Thu, 10 Dec 2026 12:13:17 GMT</pubDate>
       <sparkle:version>287</sparkle:version>
@@ -94,16 +104,6 @@
       <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.28.0</sparkle:releaseNotesLink>
       <description><![CDATA[]]></description>
       <enclosure url="https://github.com/bodco/pacenote/releases/download/v0.28.0/Pacenote-0.28.0-beta.dmg" length="23489118" type="application/octet-stream" sparkle:edSignature="SjpuiHcLhRcb0ZIvWRmHIr0KnHRafm5J3mjwl0lJPq8N/AZo3RAMgfeaH7apWN5lzU0MHgmINJjDiYT8jrpcBA=="/>
-    </item>
-    <item>
-      <title>Pacenote 0.27.2</title>
-      <pubDate>Mon, 23 Nov 2026 10:08:06 GMT</pubDate>
-      <sparkle:version>275</sparkle:version>
-      <sparkle:shortVersionString>0.27.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/bodco/live-tips/releases/tag/v0.27.2</sparkle:releaseNotesLink>
-      <description><![CDATA[]]></description>
-      <enclosure url="https://github.com/bodco/live-tips/releases/download/v0.27.2/Pacenote-0.27.2-beta.dmg" length="20679877" type="application/octet-stream" sparkle:edSignature="ooxa+GHT4rd1Zl7f5QSV5d3QSakEjteGAbWXqGZ0xoOOsX5kXb/Ngx4bqVEV3jfi2vhA7sJAHC8UH/2uZIvCBw=="/>
     </item>
   </channel>
 </rss>

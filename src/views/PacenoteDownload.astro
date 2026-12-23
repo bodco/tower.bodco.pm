@@ -35,7 +35,7 @@ const T = uk
       req: [['Мак', 'Apple Silicon (M1 і новіші)'], ['macOS', '14.4 Sonoma і новіші'], ['Диск', 'близько 3 ГБ'], ['ШІ', 'Claude, ChatGPT, Gemini чи локальний'], ['Дзвінки', 'Meet, Zoom, Teams, будь-який застосунок']],
       sum: 'Звірте файл із', sumLink: 'контрольними сумами SHA-256', skill: 'Або візьміть Pacenote як скіл для Cowork →', report: 'Знайшли баг чи маєте ідею? Напишіть нам →',
       mb: 'МБ', locale: 'uk-UA',
-      pick: 'Оберіть збірку', std: 'Pacenote', stdNote: 'Стандартна збірка. Підключається до сервера Pacenote.', vol: 'Pacenote for Volya', volNote: 'Збірка компанії Volya. Підключається до сервера Volya, для команди Volya.',
+      pick: 'Оберіть збірку', std: 'Pacenote', stdNote: 'Стандартна збірка. Підключається до сервера Pacenote.', vol: 'Pacenote Dev', volNote: 'Збірка Dev: нові можливості першими. Підключається до сервера Dev.',
     }
   : {
       title: 'Download Pacenote for Mac',
@@ -52,7 +52,7 @@ const T = uk
       req: [['Mac', 'Apple Silicon (M1 or later)'], ['macOS', '14.4 Sonoma or later'], ['Disk', 'about 3 GB'], ['AI', 'Claude, ChatGPT, Gemini or local'], ['Calls', 'Meet, Zoom, Teams, any app']],
       sum: 'Check the file with the', sumLink: 'SHA-256 checksums', skill: 'Or use Pacenote as a Cowork skill →', report: 'Found a bug or have an idea? Tell us →',
       mb: 'MB', locale: 'en-US',
-      pick: 'Choose a build', std: 'Pacenote', stdNote: 'The standard build. Connects to the Pacenote server.', vol: 'Pacenote for Volya', volNote: 'The Volya company build. Connects to the Volya server, for the Volya team.',
+      pick: 'Choose a build', std: 'Pacenote', stdNote: 'The standard build. Connects to the Pacenote server.', vol: 'Pacenote Dev', volNote: 'The Dev build: newest features first. Connects to the Dev server.',
     };
 const VOL = PN_BUILDS.volya;
 const volMB = (VOL.bytes / 1e6).toLocaleString(T.locale, { maximumFractionDigits: 1 });
