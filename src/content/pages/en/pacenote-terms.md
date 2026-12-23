@@ -4,10 +4,10 @@ lead: "Pacenote is free, open source and given as is. You decide which calls it 
 description: "Pacenote terms of use: a free, open-source (MIT) Mac app given as is. You choose the calls, get consent from the people on them and check what the AI says."
 parent: pacenote
 facts:
-  - { k: Updated, v: "17 November 2026" }
+  - { k: Updated, v: "25 November 2026" }
   - { k: Licence, v: "MIT" }
   - { k: Status, v: "beta" }
-  - { k: Account, v: "optional" }
+  - { k: Account, v: "required since 0.22.0" }
 ---
 
 These terms cover **Pacenote**: the Mac app, the recorder and the Cowork skill, with the code at [github.com/bodco/live-tips](https://github.com/bodco/live-tips). This website, pacenote.bodco.pm, is covered by these terms too. PM Control Tower, another project of the same author, has [its own terms](https://tower.bodco.pm/terms/).
@@ -29,13 +29,14 @@ Pacenote is a beta built and used by one project manager. It is provided **as is
 - **Nothing is sent for you.** Pacenote prepares notes and drafts; sending anything to a client is always your own action.
 - **Fair use of the site.** Do not attack or overload this website.
 
-<h2 id="pacenote-account">Pacenote account and server (0.11.0, optional)</h2>
+<h2 id="pacenote-account">Pacenote account and server (0.11.0, required since 0.22.0)</h2>
 
-The Pacenote account is optional: without it the app works as before. If you sign in in Settings > Account:
+You need a Pacenote account to use the app (Settings > Account), with Google or with an email and a password:
 
+- **One account per email address.** Keep your password to yourself; after too many failed attempts sign-in pauses for a while. The console in your browser accepts the same email and password.
 - **Beta, no uptime promise.** The server is in beta and can be down or change. Keep your own copies: your calls stay on your Mac and your recordings in your Drive.
 - **What you send is your responsibility.** You, or the organization you use Pacenote for, are responsible for what you send to the server, including confidential and personal information in summaries, Meeting Sheets and shared project cards, project state and file descriptions, and for having the right to send it. If you use Pacenote for an employer or a client, follow their rules on where their information may be stored.
-- **Organizations.** An organization's owner decides who sees what within it and how long data is kept.
+- **Organizations.** An organization's owner decides who sees what within it and how long data is kept; team leads and C-level use the team view (0.20.0) for the work of the organization, and the person whose calls they open can see that they did.
 - **Plans in the beta (0.19.0).** During the beta every plan is free. An owner or admin of an organization can switch its plan, and a person on Solo can start a team organization; a switch applies at once. Planned prices are shown struck through and may change; we will tell you 30 days before any plan costs money. A custom plan is changed by Pacenote on request.
 - **Fair use.** Do not store on the server what you are not allowed to store, and do not try to reach other people's data; I may suspend an account that does.
 - **Leaving.** You can delete your account at any time in Settings > Account. If the service ends, you get at least 30 days to export.
